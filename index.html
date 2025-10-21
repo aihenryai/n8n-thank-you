@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>תודה על רכישת הקורס - n8n Automation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Heebo', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            padding: 60px 40px;
+            text-align: center;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .success-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #FF6D5A 0%, #ff8a75 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            animation: scaleIn 0.5s ease-out 0.2s both;
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(0);
+            }
+            to {
+                transform: scale(1);
+            }
+        }
+
+        .success-icon svg {
+            width: 50px;
+            height: 50px;
+            stroke: white;
+            stroke-width: 3;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #1F2937;
+            margin-bottom: 16px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #6B7280;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .info-box {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            text-align: right;
+        }
+
+        .info-box h2 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #0369a1;
+            margin-bottom: 12px;
+        }
+
+        .info-box p {
+            font-size: 16px;
+            color: #475569;
+            line-height: 1.8;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF6D5A 0%, #ff8a75 100%);
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            padding: 18px 40px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 109, 90, 0.4);
+            margin-bottom: 20px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 109, 90, 0.5);
+        }
+
+        .email-notice {
+            background: #fef3f2;
+            border-right: 4px solid #FF6D5A;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: right;
+            margin-top: 30px;
+        }
+
+        .email-notice p {
+            color: #991b1b;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .email-notice strong {
+            font-weight: 600;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 40px 24px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .subtitle {
+                font-size: 16px;
+            }
+
+            .cta-button {
+                font-size: 16px;
+                padding: 16px 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-icon">
+            <svg viewBox="0 0 24 24">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+        </div>
+
+        <h1>🎉 תודה רבה על הרכישה!</h1>
+        <p class="subtitle">אנחנו שמחים שהצטרפת למסע הלמידה שלנו</p>
+
+        <div class="info-box">
+            <h2>📚 גישה מיידית לקורס</h2>
+            <p>הקורס שלך מוכן ומחכה לך! לחץ על הכפתור למטה כדי להתחיל ללמוד עכשיו.</p>
+        </div>
+
+        <a href="https://aihenryai.github.io/n8n-course-website/" class="cta-button">
+            🚀 התחל ללמוד עכשיו
+        </a>
+
+        <div class="email-notice">
+            <p>
+                <strong>💌 שים לב:</strong> 
+                הקורס ישלח גם לכתובת המייל שנרשמת איתה תוך עד <strong>שני ימי עסקים</strong>. 
+                אם לא קיבלת את המייל, בדוק גם בתיקיית הספאם.
+            </p>
+        </div>
+
+        <footer>
+            <p>זקוק לעזרה? צור קשר דרך <a href="https://taplink.cc/henry.ai">הקישור שלנו</a></p>
+            <p style="margin-top: 10px;">ערוץ היוטיוב: <a href="https://youtube.com/@AIWithHenry?sub_confirmation=1">AI With Henry</a></p>
+        </footer>
+    </div>
+</body>
+</html>
